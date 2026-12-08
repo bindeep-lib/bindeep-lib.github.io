@@ -108,3 +108,22 @@ table td[align="right"],
 table th[align="right"] {
     text-align: right !important;
 }
+
+/* Cell alignment. styles.css (MVP.css) centres every cell and then
+   un-centres only the first column: "table td, table th, table tr" is
+   centred, and "table thead th:first-child, table tr td:first-child"
+   is the exception. Centred body cells are fine for a number in a
+   narrow column, but this site's tables are full of prose cells -
+   whole sentences in a cell - and centred text forces the eye back to
+   the middle of the cell on every line. So: body cells left, header
+   row centred (the header is a short label per column, where centring
+   reads better). The [align] rules above still win - they are
+   !important - so a table that asks for a specific alignment keeps it. */
+table tbody td {
+    text-align: var(--justify-normal);
+}
+
+table thead th,
+table thead th:first-child {
+    text-align: var(--justify-important);
+}
