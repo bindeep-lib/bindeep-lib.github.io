@@ -8,6 +8,11 @@
 <p class="work-metrics">在 128 个测试程序上与 IDA Pro 9.1、Ghidra 12.1.4 同场实测，产物原样进 gcc：bindec（1.0.2）128 个全部编译通过（100%），且运行结果与原程序全部一致（100%）；IDA 与 Ghidra 分别是 0 个和 22 个。测试数据集<a href="https://github.com/bindeep-lib/DCB">已开源</a>。</p>
 </div>
 
+<div class="work-card">
+<div class="work-head"><span class="work-name">vulDetect</span><a class="work-link" href="https://bindeep.cn/#vuln">bindeep.cn ↗</a></div>
+<p class="work-desc">二进制漏洞挖掘。不需要源码，也不需要符号表或调试信息——被 strip 过的二进制同样可以分析。产出的是带 CWE 编号与严重等级的静态分析发现，定位到具体的函数与指令地址，附出错代码与反汇编片段。</p>
+</div>
+
 我们长期做这件事，也在找愿意一起做的合作方：共同研究、工程实现，或者把 bindec 用进真实的安全评估。
 
 <div class="contact">
